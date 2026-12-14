@@ -173,12 +173,11 @@ h1 .i svg{position:absolute;left:50%;bottom:.62em;width:.3em;height:.3em;transla
 .desc{flex:none;padding-left:18px;border-left:1px solid var(--line);font-size:11px;font-weight:600;line-height:1.5;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);max-width:21em}
 @media(max-width:1000px){.desc{display:none}}
 .home header:after{background:linear-gradient(#0000 30%,#131f2359 58%,#131f23e0)}
-.olas{display:grid;justify-items:center;gap:2px;margin-top:30px;padding-top:26px;border-top:1px solid #ffffff26;color:#fff}
-.olas span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ffffff99;margin-bottom:6px}
-.olas svg{width:120px;height:24px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:-4px}
-.olas b{font:400 30px/1.1 Marcellus,"Cormorant Garamond",Georgia,serif;letter-spacing:.06em;text-transform:uppercase}
-.olas i{font:400 11px/1 Marcellus,Georgia,serif;font-style:normal;letter-spacing:.42em;margin-right:-.42em;text-transform:uppercase}
-.olas em{font-style:normal;margin-top:12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#e3cfa6}
+.olas{margin-top:26px;padding-top:30px;border-top:1px solid #ffffff26;color:#fff}
+.olas svg{display:block;width:min(230px,60vw);height:auto;margin:0 auto;fill:currentColor}
+.olas .t1{font:400 520px Bellefair,Marcellus,Georgia,serif}.olas .t2{font:400 134px Quicksand,Figtree,sans-serif}
+footer>a{color:inherit}
+.cred main{max-width:680px;margin:0 auto;padding:60px 20px;font:400 17px/1.7 Figtree,system-ui,sans-serif;color:#1c2f36}.cred h1{font:700 40px/1.1 "Cormorant Garamond",serif;margin:20px 0}.cred a{color:#7a5f38}.cred li{margin:6px 0}
 /* La casita en movimiento */
 .ico{display:inline-grid;width:64px;height:64px;border-radius:22%;background:#ffffff14}
 .ico svg{width:100%;height:100%;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
@@ -193,3 +192,4 @@ h1 .i svg{position:absolute;left:50%;bottom:.62em;width:.3em;height:.3em;transla
 h1 .i svg{animation:land .9s .5s both cubic-bezier(.3,1.4,.5,1),tip 5s 3s infinite}
 h1 em .i svg{animation-delay:.85s,4.2s}
 @media(prefers-reduced-motion:reduce){.ico .r,h1 .i svg{animation:none}}
+.olas{padding-bottom:22px}
