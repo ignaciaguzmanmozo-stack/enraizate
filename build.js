@@ -222,6 +222,7 @@ function portada() {
       <label class="f">Sector o comuna<select name="s" id="sector" disabled><option value="">Primero elige la localidad</option></select></label>
     </div>
     <label class="f" id="otraf" hidden>Cuál<input name="o" placeholder="Escribe la zona, comuna o barrio" autocomplete="off"></label>
+    <label class="f">Rango de precio<select name="p"><option value="">Sin definir</option>${['Hasta 2.000 UF', '2.000 a 4.000 UF', '4.000 a 7.000 UF', '7.000 a 12.000 UF', '12.000 a 20.000 UF', 'Más de 20.000 UF'].map(r => `<option>${r}</option>`).join('')}</select></label>
     <label class="f">Qué estás buscando<textarea name="d" rows="3" placeholder="Un terreno de unos 1.000 m² cerca de la playa, hasta 3.500 UF…"></textarea></label>
     <button class="btn dark-btn" type="submit">Enviar por WhatsApp</button>
     <p class="note">Se abre WhatsApp con tu mensaje listo para enviar. No guardamos tus datos en esta página.</p>
@@ -300,7 +301,7 @@ ${footer('Enraízate · Chile · <a href="creditos/">Créditos</a>')}
   zs.onchange=()=>{const l=ZN[zs.value];sc.disabled=!l;sc.innerHTML=l?'<option value="">Todos los sectores</option>'+l.map(x=>'<option>'+x+'</option>').join('')+'<option value="otro">Otro</option>':'<option value="">'+(zs.value?'—':'Primero elige la localidad')+'</option>';otra()};
   sc.onchange=otra;
   document.getElementById('ask').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),zz=d.get('z'),ss=d.get('s')||'',oo=(d.get('o')||'').trim(),z=zz==='otra'?oo:[zz,ss==='otro'?oo:ss].filter(Boolean).join(', '),x=d.get('d').trim();
-    const m='Hola, escribo desde Enraízate. Quiero '+d.get('q').toLowerCase()+' · '+d.get('t')+(z?' · Zona: '+z:'')+(x?'. '+x:'');
+    const m='Hola, escribo desde Enraízate. Quiero '+d.get('q').toLowerCase()+' · '+d.get('t')+(z?' · Zona: '+z:'')+(d.get('p')?' · Precio: '+d.get('p'):'')+(x?'. '+x:'');
     window.open('${wa}?text='+encodeURIComponent(m),'_blank','noopener')};
   ${copyJs}
 }
