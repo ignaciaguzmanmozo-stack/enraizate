@@ -159,3 +159,14 @@ h3{font:700 clamp(26px,3vw,32px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0
 .figs .src{max-width:none;font-size:13px;color:#ffffff99}
 footer small{display:block;margin-top:10px;font-size:12px;line-height:1.6}
 @media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.place{bottom:auto;top:14px}}
+.grp{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#e3cfa6}
+h1 .i{position:relative;display:inline-block}
+h1 .i svg{position:absolute;left:50%;bottom:.62em;width:.3em;height:.3em;translate:-50% 0;overflow:visible;fill:none;stroke:#e3cfa6;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.ask{background:var(--deep);border-color:var(--deep);color:#fff}
+.ask legend,.ask .f{color:#e3cfa6}
+.ask label span{background:none;border-color:#ffffff4d;color:#fff}
+.ask input:checked+span{background:#f5f0e8;border-color:#f5f0e8;color:#1c2f36}
+.ask .f input,.ask textarea{background:#ffffff14;border-color:#ffffff4d;color:#fff}
+.ask ::placeholder{color:#ffffff99}
+.ask .dark-btn{background:#fff;color:#1c2f36}.ask .dark-btn:hover{background:#eee6d8}
+.ask .note{color:#ffffffb3}

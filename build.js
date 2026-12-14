@@ -34,6 +34,7 @@ const contacto = (titulo, texto) => `
   <p>${texto}</p>
   <a class="big" href="tel:${marca.telefono}">${marca.telefonoVisible}</a>
   <p>${marca.contacto.join(' · ')}</p>
+  <p class="grp">${marca.grupo}</p>
   <div class="row">
     <a class="btn" href="${wa}" target="_blank" rel="noopener">Escribir por WhatsApp</a>
     <button class="btn ghost" id="copy" type="button">Copiar número</button>
@@ -182,7 +183,7 @@ function portada() {
         <div class="foot"><b>${p.precio}</b><span>Ver propiedad →</span></div>
       </div>
     </a>`;
-  return `${head('Enraízate | Asesoría inmobiliaria con inteligencia artificial en Chile', 'Enraízate: asesores inmobiliarios en Chile. Conectamos a quienes buscan terrenos y departamentos con propietarios e inmobiliarias, con datos del mercado e inteligencia artificial.', '', 'assets/playas/' + marca.playas[0].img)}
+  return `${head('Enraízate | Asesoría inmobiliaria y financiera en Chile', 'Enraízate, parte de Las Olas Group: asesoría inmobiliaria y financiera en Chile. Conectamos a quienes buscan terrenos y departamentos con propietarios e inmobiliarias, con datos del mercado e inteligencia artificial.', '', 'assets/playas/' + marca.playas[0].img)}
 <body class="home">
 <nav><div class="in">
   ${logo('#')}
@@ -190,13 +191,13 @@ function portada() {
     <a href="#buscar">Qué buscas</a><a href="#propiedades">Propiedades</a><a href="#cifras">Mercado</a><a href="#como">Cómo trabajamos</a><a href="#vender">Vender</a><a href="#contacto">Contacto</a>
   </div>
 </div></nav>
-<p class="strip">Asesoría inmobiliaria con inteligencia artificial</p>
+<p class="strip">Asesoría inmobiliaria y financiera</p>
 
 <header>
   <div class="slides" id="slides">${marca.playas.map((p, i) => `<img src="assets/playas/${p.img}" alt="${p.alt}" data-l="${p.lugar}" data-c="${p.credito || ''}" style="object-position:${p.pos || '50% 58%'}"${i ? ' loading="lazy"' : ' class="on"'}>`).join('')}</div>
   <span class="place"><b id="place">${marca.playas[0].lugar}</b><small id="cred">${marca.playas[0].credito || ''}</small></span>
   <div class="hero"><div class="in">
-    <h1>Raíces prop<em>ia</em>s</h1>
+    <h1 aria-label="Raíces propias">Ra<span class="i">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 12 7l10 12"/></svg></span>ces prop<em><span class="i">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 12 7l10 12"/></svg></span>a</em>s</h1>
     <p>Un lugar para vivir. Una cartera para crecer. Conectamos a quienes buscan con propietarios e inmobiliarias, con los datos del mercado sobre la mesa.</p>
     <div class="row">
       <a class="btn" href="#buscar">Dinos qué buscas</a>
@@ -276,7 +277,7 @@ function portada() {
   </div>
 </div></section>
 ${contacto('Hablemos', 'Para consultar por una propiedad, coordinar una visita o publicar la tuya.')}
-${footer('Enraízate · Asesoría inmobiliaria · Chile<br><small>Fotos de portada: ' + marca.playas.filter(p => p.fuente).map(p => `<a href="${p.fuente}" target="_blank" rel="noopener">${p.lugar}, ${p.credito}</a>`).join(' · ') + '</small>')}
+${footer('Enraízate · Asesoría inmobiliaria y financiera · Chile<br>' + marca.grupo + '<br><small>Fotos de portada: ' + marca.playas.filter(p => p.fuente).map(p => `<a href="${p.fuente}" target="_blank" rel="noopener">${p.lugar}, ${p.credito}</a>`).join(' · ') + '</small>')}
 <script>
 {
   const sl=[...document.querySelectorAll('#slides img')],pl=document.getElementById('place');let k=0;
