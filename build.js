@@ -183,11 +183,11 @@ function portada() {
         <div class="foot"><b>${p.precio}</b><span>Ver propiedad →</span></div>
       </div>
     </a>`;
-  return `${head('Enraízate | Asesoría inmobiliaria y financiera en Chile', 'Enraízate, parte de Las Olas Group: asesoría inmobiliaria y financiera en Chile. Conectamos a quienes buscan terrenos y departamentos con propietarios e inmobiliarias, con datos del mercado e inteligencia artificial.', '', 'assets/playas/' + marca.playas[0].img)}
+  return `${head('Enraízate | Asesoría inmobiliaria y gestión patrimonial en Chile', 'Enraízate, parte de Las Olas Group: asesoría inmobiliaria y gestión patrimonial en Chile. Conectamos a quienes buscan terrenos y departamentos con propietarios e inmobiliarias, con datos del mercado e inteligencia artificial.', '', 'assets/playas/' + marca.playas[0].img)}
 <body class="home">
 <nav><div class="in">
   ${logo('#')}
-  <span class="desc">Asesoría inmobiliaria y financiera</span>
+  <span class="desc">Asesoría inmobiliaria y gestión patrimonial</span>
   <div class="scroll">
     <a href="#buscar">Qué buscas</a><a href="#propiedades">Propiedades</a><a href="#cifras">Mercado</a><a href="#como">Cómo trabajamos</a><a href="#vender">Vender</a><a href="#contacto">Contacto</a>
   </div>
@@ -277,7 +277,7 @@ function portada() {
   </div>
 </div></section>
 ${contacto('Hablemos', 'Para consultar por una propiedad, coordinar una visita o publicar la tuya.')}
-${footer('Enraízate · Asesoría inmobiliaria y financiera · Chile<br>' + marca.grupo + '<br><small>Fotos de portada: ' + marca.playas.filter(p => p.fuente).map(p => `<a href="${p.fuente}" target="_blank" rel="noopener">${p.lugar}, ${p.credito}</a>`).join(' · ') + '</small>')}
+${footer('Enraízate · Asesoría inmobiliaria y gestión patrimonial · Chile<br>' + marca.grupo + '<br><small>Fotos de portada: ' + marca.playas.filter(p => p.fuente).map(p => `<a href="${p.fuente}" target="_blank" rel="noopener">${p.lugar}, ${p.credito}</a>`).join(' · ') + '</small>')}
 <script>
 {
   const sl=[...document.querySelectorAll('#slides img')],pl=document.getElementById('place');let k=0;
