@@ -14,7 +14,7 @@ exports.marca = {
     'Litoral central': ['Algarrobo', 'Tunquén', 'El Quisco', 'Santo Domingo'],
     'Costa de O’Higgins': ['Pichilemu', 'Punta de Lobos', 'Matanzas', 'Puertecillo', 'Navidad'],
     'Santiago': ['Vitacura', 'Las Condes', 'Lo Barnechea', 'La Reina', 'Providencia', 'Ñuñoa', 'Chicureo'],
-    'Sur y lagos': ['Lago Ranco', 'Pucón', 'Villarrica', 'Puerto Varas', 'Frutillar'],
+    'Sur y lagos': ['Lago Rapel', 'Lago Ranco', 'Pucón', 'Villarrica', 'Puerto Varas', 'Frutillar'],
   },
   playas: [
     { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque en Maitencillo' },
