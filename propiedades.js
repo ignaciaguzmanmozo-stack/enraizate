@@ -9,9 +9,12 @@ exports.marca = {
   // Fotos que van pasando en la portada. Agregar aquí Pichilemu, Matanzas, etc.
   // (archivo en assets/playas/, formato horizontal, al menos 2000 px de ancho)
   playas: [
+    { img: 'pichilemu-1.jpg', lugar: 'Punta de Lobos, Pichilemu', pos: '30% 50%', alt: 'Los morros de Punta de Lobos y el mar, en Pichilemu', credito: 'Sergiowehinger, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Punta_de_Lobos,_panor%C3%A1mica.jpg' },
     { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque al atardecer en Maitencillo' },
+    { img: 'matanzas-1.jpg', lugar: 'Matanzas', pos: '50% 60%', alt: 'Playa y roqueríos de Matanzas, comuna de Navidad', credito: 'Carlos Teixidor Cadenas, CC BY-SA 4.0', fuente: 'https://commons.wikimedia.org/wiki/File:Matanzas,_comuna_de_Navidad,_Sexta_Regi%C3%B3n,_litoral_central_de_Chile.jpg' },
+    { img: 'lago-ranco-1.jpg', lugar: 'Lago Ranco', pos: '50% 55%', alt: 'Orilla de piedras y embarcadero en el Lago Ranco', credito: 'Carlos Figueroa Rojas, CC BY-SA 4.0', fuente: 'https://commons.wikimedia.org/wiki/File:Lago_Ranco,_Regi%C3%B3n_de_Los_R%C3%ADos,_2019-01-05_-_02.jpg' },
+    { img: 'pichilemu-2.jpg', lugar: 'Punta de Lobos, Pichilemu', alt: 'Tablas de surf en la arena y un surfista caminando en Punta de Lobos', credito: 'Gaspar Abrilot, CC BY-SA 2.0', fuente: 'https://commons.wikimedia.org/wiki/File:Surfer_at_Punta_de_Lobos_beach,_Pichilemu.jpg' },
     { img: 'maitencillo-2.jpg', lugar: 'Maitencillo', alt: 'Calle bajando hacia el mar al atardecer en Maitencillo' },
-    { img: 'maitencillo-3.jpg', lugar: 'Maitencillo', alt: 'Calle asfaltada con vista al mar en Maitencillo' },
   ],
 };
 

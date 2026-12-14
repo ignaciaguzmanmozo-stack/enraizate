@@ -187,17 +187,17 @@ function portada() {
 <nav><div class="in">
   ${logo('#')}
   <div class="scroll">
-    <a href="#buscar">Qué buscas</a><a href="#propiedades">Propiedades</a><a href="#como">Cómo trabajamos</a><a href="#vender">Vender</a><a href="#contacto">Contacto</a>
+    <a href="#buscar">Qué buscas</a><a href="#propiedades">Propiedades</a><a href="#cifras">Mercado</a><a href="#como">Cómo trabajamos</a><a href="#vender">Vender</a><a href="#contacto">Contacto</a>
   </div>
 </div></nav>
+<p class="strip">Asesoría inmobiliaria con inteligencia artificial</p>
 
 <header>
-  <div class="slides" id="slides">${marca.playas.map((p, i) => `<img src="assets/playas/${p.img}" alt="${p.alt}" data-l="${p.lugar}"${i ? ' loading="lazy"' : ' class="on"'}>`).join('')}</div>
-  <span class="place" id="place">${marca.playas[0].lugar}</span>
+  <div class="slides" id="slides">${marca.playas.map((p, i) => `<img src="assets/playas/${p.img}" alt="${p.alt}" data-l="${p.lugar}" data-c="${p.credito || ''}" style="object-position:${p.pos || '50% 58%'}"${i ? ' loading="lazy"' : ' class="on"'}>`).join('')}</div>
+  <span class="place"><b id="place">${marca.playas[0].lugar}</b><small id="cred">${marca.playas[0].credito || ''}</small></span>
   <div class="hero"><div class="in">
-    ${eye('Asesoría inmobiliaria con inteligencia artificial')}
-    <h1>Un lugar propio donde echar raíces</h1>
-    <p>No somos una corredora típica. Conectamos a quienes buscan con propietarios e inmobiliarias, con los datos del mercado sobre la mesa.</p>
+    <h1>Raíces prop<em>ia</em>s</h1>
+    <p>Un lugar para vivir. Una cartera para crecer. Conectamos a quienes buscan con propietarios e inmobiliarias, con los datos del mercado sobre la mesa.</p>
     <div class="row">
       <a class="btn" href="#buscar">Dinos qué buscas</a>
       <a class="btn ghost" href="#propiedades">Ver propiedades</a>
@@ -236,13 +236,28 @@ function portada() {
   </div>
 </div></section>
 
+<section class="band contact figs" id="cifras"><div class="in">
+  ${eye('El mercado en cifras')}
+  <h2>Plantar hoy, cosechar mañana</h2>
+  <p>Más de la mitad de los hogares chilenos es dueño de su vivienda. Estos son los números que miramos todos los días.</p>
+  <div class="nums">
+    <div><strong id="i-uf">$41.533,99</strong><span>Valor de la UF</span><small id="f-uf">13-12-2026 · Banco Central</small></div>
+    <div><strong id="i-dolar">$1.029,09</strong><span>Dólar observado</span><small id="f-dolar">11-12-2026 · Banco Central</small></div>
+    <div><strong id="i-tpm">4,5 %</strong><span>Tasa de política monetaria</span><small id="f-tpm">11-12-2026 · Banco Central</small></div>
+    <div><strong id="i-tasa_desempleo">9,98 %</strong><span>Tasa de desempleo</span><small id="f-tasa_desempleo">10-2026 · INE</small></div>
+    <div><strong>52,1 %</strong><span>De los hogares es dueño de su vivienda principal</span><small>2024 · Encuesta Financiera de Hogares, Banco Central</small></div>
+    <div><strong>14,4 %</strong><span>De los hogares tiene además otras propiedades</span><small>2024 · Encuesta Financiera de Hogares, Banco Central</small></div>
+  </div>
+  <p class="src">Indicadores diarios y mensuales del Banco Central de Chile y del INE, actualizados automáticamente vía mindicador.cl. Datos de hogares: <a href="https://www.bcentral.cl/es/areas/encuestas-economicas/encuesta-financiera-de-hogares" target="_blank" rel="noopener">Encuesta Financiera de Hogares 2024</a>, Banco Central de Chile. Información referencial; no constituye una recomendación de inversión.</p>
+</div></section>
+
 <section class="band" id="como"><div class="in">
   ${eye('Cómo trabajamos')}
   <h2>Asesores, no vitrinas</h2>
   <div class="steps">
     <div><i>01</i><h3>Conectamos las puntas</h3><p>Trabajamos con propietarios e inmobiliarias. Tú nos dices qué buscas y nosotros encontramos quién lo tiene.</p></div>
     <div><i>02</i><h3>Sabemos del mercado</h3><p>Miramos precios y movimientos por sector para decirte si algo está caro, barato o en su punto.</p></div>
-    <div><i>03</i><h3>Todo a la vista</h3><p>Cada propiedad tiene su propia página con fotos reales, superficie, precio, plano y tiempos de viaje.</p></div>
+    <div><i>03</i><h3>Pensamos en plusvalía</h3><p>Antes de recomendar un sector miramos accesos, servicios y lo que viene. Una propiedad también es una raíz que crece.</p></div>
   </div>
   <div class="soon">
     <span class="eye">En desarrollo</span>
@@ -261,11 +276,16 @@ function portada() {
   </div>
 </div></section>
 ${contacto('Hablemos', 'Para consultar por una propiedad, coordinar una visita o publicar la tuya.')}
-${footer('Enraízate · Asesoría inmobiliaria · Chile')}
+${footer('Enraízate · Asesoría inmobiliaria · Chile<br><small>Fotos de portada: ' + marca.playas.filter(p => p.fuente).map(p => `<a href="${p.fuente}" target="_blank" rel="noopener">${p.lugar}, ${p.credito}</a>`).join(' · ') + '</small>')}
 <script>
 {
   const sl=[...document.querySelectorAll('#slides img')],pl=document.getElementById('place');let k=0;
-  if(sl.length>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{sl[k].classList.remove('on');k=(k+1)%sl.length;sl[k].loading='eager';sl[k].classList.add('on');pl.textContent=sl[k].dataset.l},6000);
+  if(sl.length>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{sl[k].classList.remove('on');k=(k+1)%sl.length;sl[k].loading='eager';sl[k].classList.add('on');pl.textContent=sl[k].dataset.l;document.getElementById('cred').textContent=sl[k].dataset.c},6000);
+  fetch('https://mindicador.cl/api').then(r=>r.json()).then(d=>{const n=(v,x)=>v.toLocaleString('es-CL',{minimumFractionDigits:x,maximumFractionDigits:x});
+    for(const [k,x,p,src,m] of [['uf',2,1,'Banco Central'],['dolar',2,1,'Banco Central'],['tpm',2,0,'Banco Central'],['tasa_desempleo',2,0,'INE',1]]){const v=d[k];if(!v||typeof v.valor!=='number')continue;
+      const f=new Date(v.fecha),dd=String(f.getUTCDate()).padStart(2,'0'),mm=String(f.getUTCMonth()+1).padStart(2,'0');
+      document.getElementById('i-'+k).textContent=p?'$'+n(v.valor,x):n(v.valor,x).replace(/,?0+$/,'')+' %';
+      document.getElementById('f-'+k).textContent=(m?'':dd+'-')+mm+'-'+f.getUTCFullYear()+' · '+src}}).catch(()=>{});
   document.getElementById('ask').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),z=d.get('z').trim(),x=d.get('d').trim();
     const m='Hola, escribo desde Enraízate. Quiero '+d.get('q').toLowerCase()+' · '+d.get('t')+(z?' · Zona: '+z:'')+(x?'. '+x:'');
     window.open('${wa}?text='+encodeURIComponent(m),'_blank','noopener')};
