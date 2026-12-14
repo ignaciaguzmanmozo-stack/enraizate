@@ -187,11 +187,11 @@ function portada() {
 <body class="home">
 <nav><div class="in">
   ${logo('#')}
+  <span class="desc">Asesoría inmobiliaria y financiera</span>
   <div class="scroll">
     <a href="#buscar">Qué buscas</a><a href="#propiedades">Propiedades</a><a href="#cifras">Mercado</a><a href="#como">Cómo trabajamos</a><a href="#vender">Vender</a><a href="#contacto">Contacto</a>
   </div>
 </div></nav>
-<p class="strip">Asesoría inmobiliaria y financiera</p>
 
 <header>
   <div class="slides" id="slides">${marca.playas.map((p, i) => `<img src="assets/playas/${p.img}" alt="${p.alt}" data-l="${p.lugar}" data-c="${p.credito || ''}" style="object-position:${p.pos || '50% 58%'}"${i ? ' loading="lazy"' : ' class="on"'}>`).join('')}</div>

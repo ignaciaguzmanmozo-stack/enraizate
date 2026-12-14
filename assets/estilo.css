@@ -170,3 +170,6 @@ h1 .i svg{position:absolute;left:50%;bottom:.62em;width:.3em;height:.3em;transla
 .ask ::placeholder{color:#ffffff99}
 .ask .dark-btn{background:#fff;color:#1c2f36}.ask .dark-btn:hover{background:#eee6d8}
 .ask .note{color:#ffffffb3}
+.desc{flex:none;padding-left:18px;border-left:1px solid var(--line);font-size:11px;font-weight:600;line-height:1.5;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);max-width:21em}
+@media(max-width:1000px){.desc{display:none}}
+.home header:after{background:linear-gradient(#0000 30%,#131f2359 58%,#131f23e0)}

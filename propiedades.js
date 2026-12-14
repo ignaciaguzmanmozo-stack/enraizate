@@ -11,7 +11,11 @@ exports.marca = {
   // (archivo en assets/playas/, formato horizontal, al menos 2000 px de ancho)
   playas: [
     { img: 'pichilemu-1.jpg', lugar: 'Punta de Lobos, Pichilemu', pos: '30% 50%', alt: 'Los morros de Punta de Lobos y el mar, en Pichilemu', credito: 'Sergiowehinger, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Punta_de_Lobos,_panor%C3%A1mica.jpg' },
+    { img: 'zapallar-1.jpg', lugar: 'Zapallar', pos: '50% 35%', alt: 'Atardecer en la playa de Zapallar', credito: 'Jndelajara, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Playa_de_Zapallar_8_abril_2014.jpg' },
+    { img: 'lago-ranco-1.jpg', lugar: 'Lago Ranco', pos: '50% 45%', alt: 'Atardecer sobre el Lago Ranco', credito: 'Juanjorivas, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:JJR17.jpg' },
     { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque al atardecer en Maitencillo' },
+    { img: 'zapallar-2.jpg', lugar: 'Zapallar', pos: '50% 60%', alt: 'Sol poniéndose frente a la playa de Zapallar', credito: 'Jndelajara, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Playa_de_Zapallar_7_abril_2014.jpg' },
+    { img: 'lago-ranco-2.jpg', lugar: 'Lago Ranco', pos: '50% 45%', alt: 'Cielo de atardecer sobre el Lago Ranco', credito: 'Juanjorivas, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:JJR15.jpg' },
     { img: 'maitencillo-2.jpg', lugar: 'Maitencillo', alt: 'Calle bajando hacia el mar al atardecer en Maitencillo' },
   ],
 };
