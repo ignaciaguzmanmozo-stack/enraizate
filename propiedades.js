@@ -12,11 +12,11 @@ exports.marca = {
   playas: [
     { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque en Maitencillo' },
     { img: 'pichilemu-1.jpg', lugar: 'Punta de Lobos, Pichilemu', pos: '30% 50%', alt: 'Los morros de Punta de Lobos y el mar, en Pichilemu', credito: 'Sergiowehinger, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Punta_de_Lobos,_panor%C3%A1mica.jpg' },
-    { img: 'foto-04.jpg', lugar: '', pos: '40% 70%', alt: 'Roqueríos y mar azul con olas' },
-    { img: 'foto-05.jpg', lugar: '', pos: '50% 68%', alt: 'Bahía de arena y mar vista entre los árboles' },
-    { img: 'foto-09.jpg', lugar: '', pos: '50% 62%', alt: 'Playa de arena oscura, dunas y mar' },
-    { img: 'foto-01.jpg', lugar: '', pos: '50% 55%', alt: 'Flores amarillas frente al mar' },
-    { img: 'foto-08.jpg', lugar: '', pos: '50% 62%', alt: 'Laguna turquesa junto al mar' },
+    { img: 'foto-05.jpg', lugar: 'Puertecillo', pos: '50% 68%', alt: 'Bahía de arena y mar vista entre los árboles' },
+    { img: 'foto-04.jpg', lugar: 'Pichilemu', pos: '40% 70%', alt: 'Roqueríos y mar azul con olas' },
+    { img: 'foto-09.jpg', lugar: 'Matanzas', pos: '50% 62%', alt: 'Playa de arena oscura, dunas y mar' },
+    { img: 'foto-01.jpg', lugar: 'Pichilemu', pos: '50% 55%', alt: 'Flores amarillas frente al mar' },
+    { img: 'foto-08.jpg', lugar: 'Las Brisas de Santo Domingo', pos: '50% 62%', alt: 'Laguna turquesa junto al mar' },
   ],
 };
 
