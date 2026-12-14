@@ -11,6 +11,7 @@ exports.marca = {
   // (archivo en assets/playas/, formato horizontal, al menos 2000 px de ancho)
   playas: [
     { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque en Maitencillo' },
+    { img: 'pichilemu-1.jpg', lugar: 'Punta de Lobos, Pichilemu', pos: '30% 50%', alt: 'Los morros de Punta de Lobos y el mar, en Pichilemu', credito: 'Sergiowehinger, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Punta_de_Lobos,_panor%C3%A1mica.jpg' },
     { img: 'foto-04.jpg', lugar: '', pos: '40% 70%', alt: 'Roqueríos y mar azul con olas' },
     { img: 'foto-05.jpg', lugar: '', pos: '50% 68%', alt: 'Bahía de arena y mar vista entre los árboles' },
     { img: 'foto-09.jpg', lugar: '', pos: '50% 62%', alt: 'Playa de arena oscura, dunas y mar' },

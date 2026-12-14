@@ -280,7 +280,7 @@ function portada() {
   </div>
 </div></section>
 ${contacto('Hablemos', 'Para consultar por una propiedad, coordinar una visita o publicar la tuya.')}
-${footer('Enraízate · Chile')}
+${footer('Enraízate · Chile · <a href="creditos/">Créditos</a>')}
 
 <script>
 {
@@ -304,4 +304,4 @@ ${footer('Enraízate · Chile')}
 
 out('index.html', portada());
 for (const p of propiedades) out(`propiedades/${p.slug}/index.html`, propiedad(p));
-
+out('creditos/index.html', head('Créditos de fotos | Enraízate', 'Créditos de las fotografías del sitio.', '../') + `<body class="cred"><main><p><a href="../">← Volver a Enraízate</a></p><h1>Créditos de fotos</h1><p>Esta fotografía de la portada viene de Wikimedia Commons y se usa bajo su licencia. Las demás son propias.</p><ul>${marca.playas.filter(p => p.fuente).map(p => `<li>${p.lugar}: <a href="${p.fuente}" target="_blank" rel="noopener">${p.credito}</a></li>`).join('')}</ul></main></body></html>`);
