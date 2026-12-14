@@ -196,7 +196,7 @@ function portada() {
 </div></nav>
 
 <header>
-  <div class="slides" id="slides">${marca.playas.map((p, i) => `<img src="assets/playas/${p.img}" alt="${p.alt}" data-l="${p.lugar || ''}" data-c="${p.credito || ''}" style="object-position:${p.pos || '50% 58%'}"${i ? ' loading="lazy"' : ' class="on"'}>`).join('')}</div>
+  <div class="slides" id="slides">${marca.playas.map((p, i) => `<img src="assets/playas/${p.img}" alt="${p.alt}" data-l="${p.lugar || ''}" data-c="${p.credito || ''}"${p.soloAncho ? ' data-w' : ''} style="object-position:${p.pos || '50% 58%'}"${i ? ' loading="lazy"' : ' class="on"'}>`).join('')}</div>
   <span class="place"><b id="place">${marca.playas[0].lugar || ''}</b></span>
   <div class="hero"><div class="in">
     <h1 aria-label="Raíces propias">Ra<span class="i">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 12 7l10 12"/></svg></span>ces prop<em><span class="i">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 12 7l10 12"/></svg></span>a</em>s</h1>
@@ -284,7 +284,7 @@ ${footer('Enraízate · Chile · <a href="creditos/">Créditos</a>')}
 
 <script>
 {
-  const sl=[...document.querySelectorAll('#slides img')],pl=document.getElementById('place');let k=0;
+  if(innerWidth<760)document.querySelectorAll('#slides img[data-w]').forEach(e=>e.remove());const sl=[...document.querySelectorAll('#slides img')],pl=document.getElementById('place');let k=0;
   if(sl.length>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{sl[k].classList.remove('on');k=(k+1)%sl.length;sl[k].loading='eager';sl[k].classList.add('on');pl.textContent=sl[k].dataset.l},6000);
   fetch('https://mindicador.cl/api').then(r=>r.json()).then(d=>{const n=(v,x)=>v.toLocaleString('es-CL',{minimumFractionDigits:x,maximumFractionDigits:x});
     for(const [k,x,p,src,m] of [['uf',2,1,'Banco Central'],['dolar',2,1,'Banco Central'],['tpm',2,0,'Banco Central'],['tasa_desempleo',2,0,'INE',1]]){const v=d[k];if(!v||typeof v.valor!=='number')continue;

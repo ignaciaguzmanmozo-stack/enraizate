@@ -16,6 +16,7 @@ exports.marca = {
     { img: 'foto-04.jpg', lugar: 'Pichilemu', pos: '40% 70%', alt: 'Roqueríos y mar azul con olas' },
     { img: 'foto-09.jpg', lugar: 'Matanzas', pos: '50% 62%', alt: 'Playa de arena oscura, dunas y mar' },
     { img: 'foto-01.jpg', lugar: 'Pichilemu', pos: '50% 55%', alt: 'Flores amarillas frente al mar' },
+    { img: 'foto-12.jpg', lugar: 'Pichilemu', pos: '50% 96%', soloAncho: true, alt: 'Loica de pecho rojo sobre un poste frente al mar' },
     { img: 'foto-08.jpg', lugar: 'Las Brisas de Santo Domingo', pos: '50% 62%', alt: 'Laguna turquesa junto al mar' },
   ],
 };
