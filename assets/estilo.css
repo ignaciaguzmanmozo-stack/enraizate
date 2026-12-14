@@ -174,7 +174,7 @@ h1 .i svg{position:absolute;left:50%;bottom:.62em;width:.3em;height:.3em;transla
 @media(max-width:1000px){.desc{display:none}}
 .home header:after{background:linear-gradient(#0000 30%,#131f2359 58%,#131f23e0)}
 .olas{margin-top:26px;padding-top:30px;border-top:1px solid #ffffff26;color:#fff}
-.olas svg{display:block;width:min(230px,60vw);height:auto;margin:0 auto;fill:currentColor}
+.olas svg{display:block;width:130px;height:auto;margin:0 auto;fill:currentColor}
 .olas .t1{font:400 520px Bellefair,Marcellus,Georgia,serif}.olas .t2{font:400 134px Quicksand,Figtree,sans-serif}
 footer>a{color:inherit}
 .cred main{max-width:680px;margin:0 auto;padding:60px 20px;font:400 17px/1.7 Figtree,system-ui,sans-serif;color:#1c2f36}.cred h1{font:700 40px/1.1 "Cormorant Garamond",serif;margin:20px 0}.cred a{color:#7a5f38}.cred li{margin:6px 0}
@@ -193,3 +193,4 @@ h1 .i svg{animation:land .9s .5s both cubic-bezier(.3,1.4,.5,1),tip 5s 3s infini
 h1 em .i svg{animation-delay:.85s,4.2s}
 @media(prefers-reduced-motion:reduce){.ico .r,h1 .i svg{animation:none}}
 .olas{padding-bottom:22px}
+.place:has(b:empty){display:none}

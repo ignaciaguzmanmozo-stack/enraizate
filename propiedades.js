@@ -10,13 +10,12 @@ exports.marca = {
   // Fotos que van pasando en la portada. Agregar aquí Pichilemu, Matanzas, etc.
   // (archivo en assets/playas/, formato horizontal, al menos 2000 px de ancho)
   playas: [
-    { img: 'pichilemu-1.jpg', lugar: 'Punta de Lobos, Pichilemu', pos: '30% 50%', alt: 'Los morros de Punta de Lobos y el mar, en Pichilemu', credito: 'Sergiowehinger, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Punta_de_Lobos,_panor%C3%A1mica.jpg' },
-    { img: 'zapallar-1.jpg', lugar: 'Zapallar', pos: '50% 35%', alt: 'Atardecer en la playa de Zapallar', credito: 'Jndelajara, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Playa_de_Zapallar_8_abril_2014.jpg' },
-    { img: 'lago-ranco-1.jpg', lugar: 'Lago Ranco', pos: '50% 45%', alt: 'Atardecer sobre el Lago Ranco', credito: 'Juanjorivas, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:JJR17.jpg' },
-    { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque al atardecer en Maitencillo' },
-    { img: 'zapallar-2.jpg', lugar: 'Zapallar', pos: '50% 60%', alt: 'Sol poniéndose frente a la playa de Zapallar', credito: 'Jndelajara, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Playa_de_Zapallar_7_abril_2014.jpg' },
-    { img: 'lago-ranco-2.jpg', lugar: 'Lago Ranco', pos: '50% 45%', alt: 'Cielo de atardecer sobre el Lago Ranco', credito: 'Juanjorivas, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:JJR15.jpg' },
-    { img: 'maitencillo-2.jpg', lugar: 'Maitencillo', alt: 'Calle bajando hacia el mar al atardecer en Maitencillo' },
+    { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque en Maitencillo' },
+    { img: 'foto-04.jpg', lugar: '', pos: '40% 70%', alt: 'Roqueríos y mar azul con olas' },
+    { img: 'foto-05.jpg', lugar: '', pos: '50% 68%', alt: 'Bahía de arena y mar vista entre los árboles' },
+    { img: 'foto-09.jpg', lugar: '', pos: '50% 62%', alt: 'Playa de arena oscura, dunas y mar' },
+    { img: 'foto-01.jpg', lugar: '', pos: '50% 55%', alt: 'Flores amarillas frente al mar' },
+    { img: 'foto-08.jpg', lugar: '', pos: '50% 62%', alt: 'Laguna turquesa junto al mar' },
   ],
 };
 
