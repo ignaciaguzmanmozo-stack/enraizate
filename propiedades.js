@@ -9,6 +9,13 @@ exports.marca = {
   grupo: 'Parte de Las Olas Group · Servicios Financieros e Inmobiliarios',
   // Fotos que van pasando en la portada. Agregar aquí Pichilemu, Matanzas, etc.
   // (archivo en assets/playas/, formato horizontal, al menos 2000 px de ancho)
+  zonas: {
+    'Litoral norte': ['Maitencillo', 'Cachagua', 'Zapallar', 'Papudo', 'Quirilluca', 'Puchuncaví', 'Concón', 'Reñaca', 'Viña del Mar'],
+    'Litoral central': ['Algarrobo', 'Tunquén', 'El Quisco', 'Santo Domingo'],
+    'Costa de O’Higgins': ['Pichilemu', 'Punta de Lobos', 'Matanzas', 'Puertecillo', 'Navidad'],
+    'Santiago': ['Vitacura', 'Las Condes', 'Lo Barnechea', 'La Reina', 'Providencia', 'Ñuñoa', 'Chicureo'],
+    'Sur y lagos': ['Lago Ranco', 'Pucón', 'Villarrica', 'Puerto Varas', 'Frutillar'],
+  },
   playas: [
     { img: 'maitencillo-1.jpg', lugar: 'Maitencillo', alt: 'Vista al mar y al bosque en Maitencillo' },
     { img: 'pichilemu-1.jpg', lugar: 'Punta de Lobos, Pichilemu', pos: '30% 50%', alt: 'Los morros de Punta de Lobos y el mar, en Pichilemu', credito: 'Sergiowehinger, CC BY-SA 3.0', fuente: 'https://commons.wikimedia.org/wiki/File:Punta_de_Lobos,_panor%C3%A1mica.jpg' },

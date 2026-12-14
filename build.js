@@ -217,7 +217,11 @@ function portada() {
   <form class="ask" id="ask">
     <fieldset><legend>Quiero</legend>${['Comprar', 'Invertir', 'Vender'].map((t, i) => `<label><input type="radio" name="q" value="${t}"${i ? '' : ' checked'}><span>${t}</span></label>`).join('')}</fieldset>
     <fieldset><legend>Tipo</legend>${['Terreno', 'Departamento', 'Casa'].map((t, i) => `<label><input type="radio" name="t" value="${t}"${i ? '' : ' checked'}><span>${t}</span></label>`).join('')}</fieldset>
-    <label class="f">Zona o comuna<input name="z" placeholder="Maitencillo, Zapallar, Vitacura…" autocomplete="off"></label>
+    <div class="two">
+      <label class="f">Localidad<select name="z" id="zona"><option value="">Elige una zona</option>${Object.keys(marca.zonas).map(z => `<option>${z}</option>`).join('')}<option value="otra">Otra</option></select></label>
+      <label class="f">Sector o comuna<select name="s" id="sector" disabled><option value="">Primero elige la localidad</option></select></label>
+    </div>
+    <label class="f" id="otraf" hidden>Cuál<input name="o" placeholder="Escribe la zona, comuna o barrio" autocomplete="off"></label>
     <label class="f">Qué estás buscando<textarea name="d" rows="3" placeholder="Un terreno de unos 1.000 m² cerca de la playa, hasta 3.500 UF…"></textarea></label>
     <button class="btn dark-btn" type="submit">Enviar por WhatsApp</button>
     <p class="note">Se abre WhatsApp con tu mensaje listo para enviar. No guardamos tus datos en esta página.</p>
@@ -291,7 +295,11 @@ ${footer('Enraízate · Chile · <a href="creditos/">Créditos</a>')}
       const f=new Date(v.fecha),dd=String(f.getUTCDate()).padStart(2,'0'),mm=String(f.getUTCMonth()+1).padStart(2,'0');
       document.getElementById('i-'+k).textContent=p?'$'+n(v.valor,x):n(v.valor,x).replace(/,?0+$/,'')+' %';
       document.getElementById('f-'+k).textContent=(m?'':dd+'-')+mm+'-'+f.getUTCFullYear()+' · '+src}}).catch(()=>{});
-  document.getElementById('ask').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),z=d.get('z').trim(),x=d.get('d').trim();
+  const ZN=${JSON.stringify(marca.zonas)},zs=document.getElementById('zona'),sc=document.getElementById('sector'),of=document.getElementById('otraf');
+  const otra=()=>{of.hidden=!(zs.value==='otra'||sc.value==='otro');if(of.hidden)of.querySelector('input').value=''};
+  zs.onchange=()=>{const l=ZN[zs.value];sc.disabled=!l;sc.innerHTML=l?'<option value="">Todos los sectores</option>'+l.map(x=>'<option>'+x+'</option>').join('')+'<option value="otro">Otro</option>':'<option value="">'+(zs.value?'—':'Primero elige la localidad')+'</option>';otra()};
+  sc.onchange=otra;
+  document.getElementById('ask').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),zz=d.get('z'),ss=d.get('s')||'',oo=(d.get('o')||'').trim(),z=zz==='otra'?oo:[zz,ss==='otro'?oo:ss].filter(Boolean).join(', '),x=d.get('d').trim();
     const m='Hola, escribo desde Enraízate. Quiero '+d.get('q').toLowerCase()+' · '+d.get('t')+(z?' · Zona: '+z:'')+(x?'. '+x:'');
     window.open('${wa}?text='+encodeURIComponent(m),'_blank','noopener')};
   ${copyJs}

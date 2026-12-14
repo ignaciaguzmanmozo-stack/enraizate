@@ -194,3 +194,7 @@ h1 em .i svg{animation-delay:.85s,4.2s}
 @media(prefers-reduced-motion:reduce){.ico .r,h1 .i svg{animation:none}}
 .olas{padding-bottom:22px}
 .place:has(b:empty){display:none}
+.ask .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:620px){.ask .two{grid-template-columns:1fr}}
+.ask select{width:100%;padding:13px 40px 13px 14px;border:1px solid #ffffff4d;border-radius:0;background:#ffffff14 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23fff' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center/12px;color:#fff;font:400 16px/1.5 Figtree,system-ui,sans-serif;letter-spacing:0;text-transform:none;appearance:none;-webkit-appearance:none;cursor:pointer}
+.ask select:disabled{opacity:.5;cursor:default}.ask select option{color:#1c2f36;background:#fff}.ask select:focus-visible{outline:2px solid #e3cfa6;outline-offset:2px}
+.ask [hidden]{display:none}
