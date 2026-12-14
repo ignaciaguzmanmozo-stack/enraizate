@@ -9,6 +9,7 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
 const LOGO = 'enr<u>a<span class="i">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 12 7l10 12"/></svg></span></u>zate';
 const logo = (href) => `<a class="lg" href="${href}" aria-label="Enraízate Propiedades, inicio"><b>${LOGO}</b></a>`;
+const casita = (c = '') => `<span class="ico ${c}" aria-hidden="true"><svg viewBox="0 0 64 64"><path class="r" d="M10 31 32 11l22 20"/><path class="m" d="M17 35v17h30V35"/><path class="p" d="M32 40v12"/></svg></span>`;
 const eye = t => `<span class="eye">${t}</span>`;
 
 const head = (title, desc, root, img) => `<!DOCTYPE html>
@@ -29,6 +30,7 @@ ${img ? `<meta property="og:image" content="${img}">\n` : ''}<link rel="preconne
 
 const contacto = (titulo, texto) => `
 <section class="band contact" id="contacto"><div class="in">
+  ${casita('big')}
   ${eye('Contacto')}
   <h2>${titulo}</h2>
   <p>${texto}</p>
@@ -261,6 +263,7 @@ function portada() {
     <div><i>03</i><h3>Pensamos en plusvalía</h3><p>Antes de recomendar un sector miramos accesos, servicios y lo que viene. Una propiedad también es una raíz que crece.</p></div>
   </div>
   <div class="soon">
+    ${casita('b')}
     <span class="eye">En desarrollo</span>
     <h3>Asesor Enraízate con inteligencia artificial</h3>
     <p>Estamos construyendo un asesor al que le puedas preguntar lo que necesites, a cualquier hora, y que responda con precios de referencia por sector tomados de registros públicos. Mientras tanto, te respondemos nosotros.</p>
