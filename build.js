@@ -22,7 +22,7 @@ const head = (title, desc, root, img) => `<!DOCTYPE html>
 <meta property="og:description" content="${desc}">
 <meta property="og:type" content="website">
 ${img ? `<meta property="og:image" content="${img}">\n` : ''}<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Marcellus&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="${root}assets/icono.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${root}assets/estilo.css">
 </head>`;
@@ -34,7 +34,6 @@ const contacto = (titulo, texto) => `
   <p>${texto}</p>
   <a class="big" href="tel:${marca.telefono}">${marca.telefonoVisible}</a>
   <p>${marca.contacto.join(' · ')}</p>
-  <p class="grp">${marca.grupo}</p>
   <div class="row">
     <a class="btn" href="${wa}" target="_blank" rel="noopener">Escribir por WhatsApp</a>
     <button class="btn ghost" id="copy" type="button">Copiar número</button>
@@ -42,7 +41,8 @@ const contacto = (titulo, texto) => `
 </div></section>`;
 
 const footer = (linea) => `
-<footer><div class="lg" role="img" aria-label="Enraízate Propiedades"><b>${LOGO}</b><small>Propiedades</small></div>${linea}</footer>`;
+<footer><div class="lg" role="img" aria-label="Enraízate Propiedades"><b>${LOGO}</b><small>Propiedades</small></div>${linea}
+<div class="olas"><span>Parte de</span><svg viewBox="0 0 200 40" aria-hidden="true"><path d="M4 22c10-9 22-9 32-2s24 9 40 2 30-18 52-17c14 1 22 8 20 15-1 5-8 5-9 0-1-6 6-9 12-6 5 3 5 9 12 9 6 0 8-4 14-4 6 0 9 4 18 3"/></svg><b>Las Olas</b><i>Group</i><em>Asesoría inmobiliaria y gestión patrimonial</em></div></footer>`;
 
 const copyJs = `const copy=document.getElementById('copy');
   copy.onclick=async()=>{try{await navigator.clipboard.writeText('${marca.telefono}');copy.textContent='Número copiado'}catch{copy.textContent='${marca.telefonoVisible}'}};`;
@@ -277,7 +277,7 @@ function portada() {
   </div>
 </div></section>
 ${contacto('Hablemos', 'Para consultar por una propiedad, coordinar una visita o publicar la tuya.')}
-${footer('Enraízate · Asesoría inmobiliaria y gestión patrimonial · Chile<br>' + marca.grupo + '<br><small>Fotos de portada: ' + marca.playas.filter(p => p.fuente).map(p => `<a href="${p.fuente}" target="_blank" rel="noopener">${p.lugar}, ${p.credito}</a>`).join(' · ') + '</small>')}
+${footer('Enraízate · Chile<br><small>Fotos de portada: ' + marca.playas.filter(p => p.fuente).map(p => `<a href="${p.fuente}" target="_blank" rel="noopener">${p.lugar}, ${p.credito}</a>`).join(' · ') + '</small>')}
 <script>
 {
   const sl=[...document.querySelectorAll('#slides img')],pl=document.getElementById('place');let k=0;
